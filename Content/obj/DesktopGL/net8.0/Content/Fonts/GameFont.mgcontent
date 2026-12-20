@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>C:/Users/hp/AppData/Local/Temp/claude/s/800988011181/scratchpad/fbp/FlappyBird/Content/Fonts/GameFont.spritefont</SourceFile>
+  <SourceTime>2026-12-21T01:51:40.6205164+03:00</SourceTime>
+  <DestFile>C:/Users/hp/AppData/Local/Temp/claude/s/800988011181/scratchpad/fbp/FlappyBird/Content/bin/DesktopGL/Content/Fonts/GameFont.xnb</DestFile>
+  <DestTime>2026-12-21T01:55:01.7909911+03:00</DestTime>
+  <Importer>FontDescriptionImporter</Importer>
+  <ImporterTime>2026-08-15T00:50:10+03:00</ImporterTime>
+  <Processor>FontDescriptionProcessor</Processor>
+  <ProcessorTime>2026-08-15T00:50:10+03:00</ProcessorTime>
+  <Parameters>
+    <Key>PremultiplyAlpha</Key>
+    <Value>True</Value>
+  </Parameters>
+  <Parameters>
+    <Key>TextureFormat</Key>
+    <Value>Color</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>
