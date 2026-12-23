@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Sprites/background-day.png</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Sprites/base.png</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Sprites/gameover.png</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Sprites/message.png</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Sprites/pipe-green.png</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Sprites/yellowbird-downflap.png</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Sprites/yellowbird-midflap.png</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Sprites/yellowbird-upflap.png</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Sprites/Numbers/0.png</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Sprites/Numbers/1.png</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Sprites/Numbers/2.png</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Sprites/Numbers/3.png</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Sprites/Numbers/4.png</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Sprites/Numbers/5.png</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Sprites/Numbers/6.png</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Sprites/Numbers/7.png</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Sprites/Numbers/8.png</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Sprites/Numbers/9.png</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Audio/die.wav</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Audio/hit.wav</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Audio/point.wav</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Audio/swoosh.wav</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Audio/wing.wav</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Audio/music.wav</File>
+    <File>C:/Projects/FlappyBirdProject/FlappyBird/Content/Fonts/GameFont.spritefont</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>
