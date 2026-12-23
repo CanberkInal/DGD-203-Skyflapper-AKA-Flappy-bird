@@ -1,7 +1,7 @@
 # Sky Flapper
 By Canberk Inal
  
- Cihat Erdem
+ Cihat Arslan
 
 
 A Flappy Bird style game made with C# and MonoGame for the final exam project.
