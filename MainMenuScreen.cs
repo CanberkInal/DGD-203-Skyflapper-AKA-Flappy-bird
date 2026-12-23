@@ -3,12 +3,14 @@ using Microsoft.Xna.Framework.Graphics;
 
 namespace FlappyBird
 {
+    // The title screen
     public class MainMenuScreen
     {
         private Texture2D messageTexture;
         private SpriteFont font;
         private float blinkTimer;
 
+        // The part of message.png that is drawn
         private Rectangle messagePart = new Rectangle(0, 80, 184, 187);
 
         public MainMenuScreen(Texture2D messageTexture, SpriteFont font)
@@ -29,6 +31,7 @@ namespace FlappyBird
             float messageX = (Game1.ScreenWidth - messagePart.Width) / 2f;
             spriteBatch.Draw(messageTexture, new Vector2(messageX, 100), messagePart, Color.White);
 
+            // Half a second visible, half a second hidden
             if ((int)(blinkTimer * 2) % 2 == 0)
             {
                 TextHelper.DrawCentered(spriteBatch, font, "Press SPACE or Click", 300, Color.White);

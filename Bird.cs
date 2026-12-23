@@ -1,22 +1,23 @@
-using System;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 
 namespace FlappyBird
 {
+    // The player: falls with gravity and flaps up
     public class Bird
     {
         private const float Gravity = 900f;
+        // Negative because Y gets smaller when going up
         private const float FlapStrength = -280f;
         private const float MaxFallSpeed = 450f;
 
         private Animation flyAnimation;
         private float startY;
-        private float hoverTimer;
+        private float hoverSpeed = 15f;
 
         public Vector2 Position;
-        public float Velocity;
-        public float Rotation;
+        private float Velocity;
+        private float Rotation;
 
         public Bird(Texture2D[] frames, Vector2 startPosition)
         {
@@ -25,6 +26,7 @@ namespace FlappyBird
             startY = startPosition.Y;
         }
 
+        // Hitbox, a bit smaller than the picture so the game feels fair
         public Rectangle Bounds
         {
             get
@@ -52,6 +54,7 @@ namespace FlappyBird
         {
             float deltaTime = (float)gameTime.ElapsedGameTime.TotalSeconds;
 
+            // Gravity changes the speed, the speed changes the position
             Velocity += Gravity * deltaTime;
             if (Velocity > MaxFallSpeed)
             {
@@ -59,21 +62,37 @@ namespace FlappyBird
             }
             Position.Y += Velocity * deltaTime;
 
+            // Do not leave the top of the screen
             if (Position.Y < 0)
             {
                 Position.Y = 0;
                 Velocity = 0;
             }
 
-            Rotation = MathHelper.Clamp(Velocity / 400f, -0.4f, 1.4f);
+            // Look up when rising, look down when falling
+            Rotation = Velocity / 400f;
+            if (Rotation < -0.4f)
+            {
+                Rotation = -0.4f;
+            }
 
             flyAnimation.Update(gameTime);
         }
 
+        // Moves the bird slowly up and down on the menu
         public void UpdateHover(GameTime gameTime)
         {
-            hoverTimer += (float)gameTime.ElapsedGameTime.TotalSeconds;
-            Position.Y = startY + (float)Math.Sin(hoverTimer * 4f) * 6f;
+            float deltaTime = (float)gameTime.ElapsedGameTime.TotalSeconds;
+
+            Position.Y += hoverSpeed * deltaTime;
+            if (Position.Y > startY + 6f)
+            {
+                hoverSpeed = -15f;
+            }
+            else if (Position.Y < startY - 6f)
+            {
+                hoverSpeed = 15f;
+            }
             Rotation = 0f;
 
             flyAnimation.Update(gameTime);

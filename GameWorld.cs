@@ -3,6 +3,7 @@ using Microsoft.Xna.Framework.Graphics;
 
 namespace FlappyBird
 {
+    // Controls everything that happens during a round
     public class GameWorld
     {
         public const int WinningScore = 20;
@@ -28,6 +29,7 @@ namespace FlappyBird
             this.soundManager = soundManager;
         }
 
+        // Prepares a new round
         public void Reset()
         {
             bird.Reset();
@@ -37,6 +39,7 @@ namespace FlappyBird
             HasWon = false;
         }
 
+        // The game gets faster with every point
         private float CurrentSpeed
         {
             get { return StartSpeed + Score * SpeedPerPoint; }
@@ -54,6 +57,7 @@ namespace FlappyBird
             pipeManager.Update(gameTime, CurrentSpeed);
             ground.Update(gameTime, CurrentSpeed);
 
+            // Give points for the pipes behind the bird
             int passed = pipeManager.CountPassedPipes(bird.Position.X);
             if (passed > 0)
             {
@@ -66,6 +70,7 @@ namespace FlappyBird
                 }
             }
 
+            // The bird dies if it hits a pipe or the ground
             if (pipeManager.CheckCollision(bird.Bounds))
             {
                 soundManager.PlayHit();
@@ -79,6 +84,7 @@ namespace FlappyBird
             }
         }
 
+        // On the menu the bird only floats, there are no pipes
         public void UpdateMenu(GameTime gameTime)
         {
             bird.UpdateHover(gameTime);
@@ -87,6 +93,7 @@ namespace FlappyBird
 
         public void Draw(SpriteBatch spriteBatch)
         {
+            // Repeat the background until the screen is full
             for (int x = 0; x < Game1.ScreenWidth; x += background.Width)
             {
                 spriteBatch.Draw(background, new Vector2(x, 0), Color.White);

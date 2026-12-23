@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\hp\\AppData\\Local\\Temp\\claude\\s\\800988011181\\scratchpad\\fbp\\FlappyBird\\FlappyBird.csproj": {}
+    "C:\\Projects\\FlappyBirdProject\\FlappyBird\\FlappyBird.csproj": {}
   },
   "projects": {
-    "C:\\Users\\hp\\AppData\\Local\\Temp\\claude\\s\\800988011181\\scratchpad\\fbp\\FlappyBird\\FlappyBird.csproj": {
+    "C:\\Projects\\FlappyBirdProject\\FlappyBird\\FlappyBird.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\hp\\AppData\\Local\\Temp\\claude\\s\\800988011181\\scratchpad\\fbp\\FlappyBird\\FlappyBird.csproj",
+        "projectUniqueName": "C:\\Projects\\FlappyBirdProject\\FlappyBird\\FlappyBird.csproj",
         "projectName": "FlappyBird",
-        "projectPath": "C:\\Users\\hp\\AppData\\Local\\Temp\\claude\\s\\800988011181\\scratchpad\\fbp\\FlappyBird\\FlappyBird.csproj",
+        "projectPath": "C:\\Projects\\FlappyBirdProject\\FlappyBird\\FlappyBird.csproj",
         "packagesPath": "C:\\Users\\hp\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\hp\\AppData\\Local\\Temp\\claude\\s\\800988011181\\scratchpad\\fbp\\FlappyBird\\obj\\",
+        "outputPath": "C:\\Projects\\FlappyBirdProject\\FlappyBird\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

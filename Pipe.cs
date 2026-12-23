@@ -3,6 +3,7 @@ using Microsoft.Xna.Framework.Graphics;
 
 namespace FlappyBird
 {
+    // One obstacle: a top pipe and a bottom pipe with a gap between them
     public class Pipe
     {
         private Texture2D texture;
@@ -10,6 +11,7 @@ namespace FlappyBird
         private float gapSize;
 
         public float X;
+        // True after the player got the point for this pipe
         public bool IsScored;
 
         public Pipe(Texture2D texture, float x, float gapCenterY, float gapSize)
@@ -50,6 +52,7 @@ namespace FlappyBird
             X -= speed * deltaTime;
         }
 
+        // True if the bird touches the top or the bottom pipe
         public bool CollidesWith(Rectangle birdBounds)
         {
             return birdBounds.Intersects(TopBounds) || birdBounds.Intersects(BottomBounds);
@@ -57,6 +60,7 @@ namespace FlappyBird
 
         public void Draw(SpriteBatch spriteBatch)
         {
+            // The top pipe is the same picture upside down
             spriteBatch.Draw(texture, TopBounds, null, Color.White, 0f, Vector2.Zero, SpriteEffects.FlipVertically, 0f);
             spriteBatch.Draw(texture, BottomBounds, Color.White);
         }

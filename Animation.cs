@@ -3,6 +3,7 @@ using Microsoft.Xna.Framework.Graphics;
 
 namespace FlappyBird
 {
+    // Shows a list of pictures one after another
     public class Animation
     {
         private Texture2D[] frames;
@@ -30,6 +31,7 @@ namespace FlappyBird
                 timer = 0f;
                 currentFrame++;
 
+                // Go back to the first picture after the last one
                 if (currentFrame >= frames.Length)
                 {
                     currentFrame = 0;

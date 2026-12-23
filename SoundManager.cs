@@ -4,6 +4,7 @@ using Microsoft.Xna.Framework.Media;
 
 namespace FlappyBird
 {
+    // Loads and plays all the sounds and the music
     public class SoundManager
     {
         private SoundEffect wingSound;
@@ -23,6 +24,7 @@ namespace FlappyBird
             backgroundMusic = content.Load<Song>("Audio/music");
         }
 
+        // Play(volume, pitch, left-right balance)
         public void PlayWing()   { wingSound.Play(0.5f, 0f, 0f); }
         public void PlayPoint()  { pointSound.Play(0.5f, 0f, 0f); }
         public void PlayHit()    { hitSound.Play(0.6f, 0f, 0f); }

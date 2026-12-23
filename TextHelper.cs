@@ -3,6 +3,7 @@ using Microsoft.Xna.Framework.Graphics;
 
 namespace FlappyBird
 {
+    // Draws centered text with a small shadow
     public static class TextHelper
     {
         public static void DrawCentered(SpriteBatch spriteBatch, SpriteFont font, string text, float y, Color color, float scale = 1f)

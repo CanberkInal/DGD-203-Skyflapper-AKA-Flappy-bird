@@ -3,6 +3,7 @@ using Microsoft.Xna.Framework.Graphics;
 
 namespace FlappyBird
 {
+    // The screen after a round, used for both winning and losing
     public class EndScreen
     {
         private Texture2D gameOverTexture;
@@ -20,6 +21,7 @@ namespace FlappyBird
             this.font = font;
         }
 
+        // Puts the title above the screen so it can slide down
         public void Show()
         {
             titleY = -60f;
@@ -39,6 +41,7 @@ namespace FlappyBird
 
         public void Draw(SpriteBatch spriteBatch, bool playerWon, int score, int bestScore)
         {
+            // Make the game behind the text darker
             spriteBatch.Draw(pixel, new Rectangle(0, 0, Game1.ScreenWidth, Game1.ScreenHeight), Color.Black * 0.4f);
 
             if (playerWon)

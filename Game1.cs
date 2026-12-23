@@ -4,11 +4,14 @@ using Microsoft.Xna.Framework.Input;
 
 namespace FlappyBird
 {
+    // Main class: loads the content and switches between the screens
     public class Game1 : Game
     {
+        // The game world is always 512 units high, the width depends on the monitor
         public const int ScreenHeight = 512;
         public static int ScreenWidth;
 
+        // How many times bigger everything is drawn to fill the monitor
         private float scale;
 
         private GraphicsDeviceManager graphics;
@@ -18,6 +21,7 @@ namespace FlappyBird
         private int bestScore;
 
         private SoundManager soundManager;
+        private SaveManager saveManager;
         private ScoreDisplay scoreDisplay;
         private GameWorld gameWorld;
         private MainMenuScreen mainMenuScreen;
@@ -38,9 +42,10 @@ namespace FlappyBird
 
             Content.RootDirectory = "Content";
             IsMouseVisible = true;
-            Window.Title = "Sky Flapper";
+            Window.Title = "Flappy Bird look-alike";
         }
 
+        // Runs once at the start: loads files and creates all the objects
         protected override void LoadContent()
         {
             spriteBatch = new SpriteBatch(GraphicsDevice);
@@ -59,11 +64,16 @@ namespace FlappyBird
             };
             SpriteFont font = Content.Load<SpriteFont>("Fonts/GameFont");
 
+            // One white pixel, stretched and colored to draw boxes
             Texture2D pixel = new Texture2D(GraphicsDevice, 1, 1);
             pixel.SetData(new[] { Color.White });
 
             soundManager = new SoundManager();
             soundManager.LoadContent(Content);
+
+            // Read the best score from the last time the game was played
+            saveManager = new SaveManager();
+            bestScore = saveManager.Load();
 
             scoreDisplay = new ScoreDisplay();
             scoreDisplay.LoadContent(Content);
@@ -80,6 +90,7 @@ namespace FlappyBird
             soundManager.PlayMusic();
         }
 
+        // Runs every frame: updates only the current screen
         protected override void Update(GameTime gameTime)
         {
             InputHelper.Update();
@@ -154,17 +165,20 @@ namespace FlappyBird
             currentState = GameState.Playing;
         }
 
+        // Saves the best score if it was beaten and shows the end screen
         private void EndRound(GameState endState)
         {
             if (gameWorld.Score > bestScore)
             {
                 bestScore = gameWorld.Score;
+                saveManager.Save(bestScore);
             }
 
             endScreen.Show();
             currentState = endState;
         }
 
+        // Runs every frame: draws the world first, then the text on top
         protected override void Draw(GameTime gameTime)
         {
             GraphicsDevice.Clear(Color.Black);

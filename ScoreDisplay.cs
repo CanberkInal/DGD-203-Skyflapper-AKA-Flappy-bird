@@ -4,6 +4,7 @@ using Microsoft.Xna.Framework.Graphics;
 
 namespace FlappyBird
 {
+    // Draws the score with number pictures
     public class ScoreDisplay
     {
         private Texture2D[] digitTextures = new Texture2D[10];
@@ -20,19 +21,21 @@ namespace FlappyBird
         {
             string text = number.ToString();
 
+            // Find the total width first, so the score can be centered
             int totalWidth = 0;
             foreach (char c in text)
             {
-                totalWidth += digitTextures[c - '0'].Width;
+                int digit = int.Parse(c.ToString());
+                totalWidth += digitTextures[digit].Width;
             }
 
             float x = (Game1.ScreenWidth - totalWidth) / 2f;
 
             foreach (char c in text)
             {
-                Texture2D digit = digitTextures[c - '0'];
-                spriteBatch.Draw(digit, new Vector2(x, y), Color.White);
-                x += digit.Width;
+                int digit = int.Parse(c.ToString());
+                spriteBatch.Draw(digitTextures[digit], new Vector2(x, y), Color.White);
+                x += digitTextures[digit].Width;
             }
         }
     }

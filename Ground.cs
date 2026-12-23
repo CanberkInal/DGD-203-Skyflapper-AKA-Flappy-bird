@@ -3,6 +3,7 @@ using Microsoft.Xna.Framework.Graphics;
 
 namespace FlappyBird
 {
+    // The moving ground at the bottom of the screen
     public class Ground
     {
         private Texture2D texture;
@@ -22,6 +23,7 @@ namespace FlappyBird
         {
             scrollOffset += speed * (float)gameTime.ElapsedGameTime.TotalSeconds;
 
+            // Start again after one picture width, so the ground looks endless
             if (scrollOffset >= texture.Width)
             {
                 scrollOffset -= texture.Width;

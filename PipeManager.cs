@@ -5,6 +5,7 @@ using Microsoft.Xna.Framework.Graphics;
 
 namespace FlappyBird
 {
+    // Creates, moves and removes all the pipes
     public class PipeManager
     {
         private const float SpawnInterval = 1.5f;
@@ -30,6 +31,7 @@ namespace FlappyBird
         {
             float deltaTime = (float)gameTime.ElapsedGameTime.TotalSeconds;
 
+            // Create a new pipe every 1.5 seconds
             spawnTimer += deltaTime;
             if (spawnTimer >= SpawnInterval)
             {
@@ -42,9 +44,14 @@ namespace FlappyBird
                 pipe.Update(speed, deltaTime);
             }
 
-            pipes.RemoveAll(pipe => pipe.X + pipe.Width < 0);
+            // The first pipe in the list is the oldest, remove it when it leaves the screen
+            if (pipes.Count > 0 && pipes[0].X + pipes[0].Width < 0)
+            {
+                pipes.RemoveAt(0);
+            }
         }
 
+        // Adds a pipe at the right edge with the gap at a random height
         private void SpawnPipe()
         {
             float gapCenterY = random.Next(130, 300);
@@ -63,6 +70,7 @@ namespace FlappyBird
             return false;
         }
 
+        // Counts the pipes the bird just passed, each pipe only once
         public int CountPassedPipes(float birdX)
         {
             int passed = 0;
