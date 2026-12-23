@@ -1,1 +1,26 @@
 Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"C:/Projects/Teslim/Content/Audio/die.wav","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Audio/die.xnb","SoundEffectProcessor","SoundEffectContent",194894,194921,0,2058339
+"C:/Projects/Teslim/Content/Audio/hit.wav","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Audio/hit.xnb","SoundEffectProcessor","SoundEffectContent",96590,96617,0,160875
+"C:/Projects/Teslim/Content/Audio/music.wav","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Audio/music.xnb","SongProcessor","SongContent",4838444,123,0,4273762
+"C:/Projects/Teslim/Content/Audio/point.wav","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Audio/point.xnb","SoundEffectProcessor","SoundEffectContent",177486,177513,0,1670201
+"C:/Projects/Teslim/Content/Audio/swoosh.wav","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Audio/swoosh.xnb","SoundEffectProcessor","SoundEffectContent",354638,354665,0,185754
+"C:/Projects/Teslim/Content/Audio/wing.wav","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Audio/wing.xnb","SoundEffectProcessor","SoundEffectContent",29902,29929,0,1367725
+"C:/Projects/Teslim/Content/Fonts/GameFont.spritefont","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Fonts/GameFont.xnb","FontDescriptionProcessor","SpriteFontContent",487,80921,0,0628759
+"C:/Projects/Teslim/Content/Sprites/background-day.png","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Sprites/background-day.xnb","TextureProcessor","Texture2DContent",7026,589909,0,1296265
+"C:/Projects/Teslim/Content/Sprites/base.png","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Sprites/base.xnb","TextureProcessor","Texture2DContent",470,150613,0,0054633
+"C:/Projects/Teslim/Content/Sprites/gameover.png","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Sprites/gameover.xnb","TextureProcessor","Texture2DContent",758,32341,0,0039485
+"C:/Projects/Teslim/Content/Sprites/message.png","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Sprites/message.xnb","TextureProcessor","Texture2DContent",1602,196597,0,0086712
+"C:/Projects/Teslim/Content/Sprites/Numbers/0.png","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Sprites/Numbers/0.xnb","TextureProcessor","Texture2DContent",339,3541,0,0026354
+"C:/Projects/Teslim/Content/Sprites/Numbers/1.png","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Sprites/Numbers/1.xnb","TextureProcessor","Texture2DContent",336,2389,0,0077871
+"C:/Projects/Teslim/Content/Sprites/Numbers/2.png","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Sprites/Numbers/2.xnb","TextureProcessor","Texture2DContent",345,3541,0,0024691
+"C:/Projects/Teslim/Content/Sprites/Numbers/3.png","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Sprites/Numbers/3.xnb","TextureProcessor","Texture2DContent",339,3541,0,0023633
+"C:/Projects/Teslim/Content/Sprites/Numbers/4.png","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Sprites/Numbers/4.xnb","TextureProcessor","Texture2DContent",346,3541,0,0035349
+"C:/Projects/Teslim/Content/Sprites/Numbers/5.png","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Sprites/Numbers/5.xnb","TextureProcessor","Texture2DContent",345,3541,0,0032195
+"C:/Projects/Teslim/Content/Sprites/Numbers/6.png","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Sprites/Numbers/6.xnb","TextureProcessor","Texture2DContent",344,3541,0,0027653
+"C:/Projects/Teslim/Content/Sprites/Numbers/7.png","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Sprites/Numbers/7.xnb","TextureProcessor","Texture2DContent",345,3541,0,0024654
+"C:/Projects/Teslim/Content/Sprites/Numbers/8.png","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Sprites/Numbers/8.xnb","TextureProcessor","Texture2DContent",338,3541,0,0030519
+"C:/Projects/Teslim/Content/Sprites/Numbers/9.png","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Sprites/Numbers/9.xnb","TextureProcessor","Texture2DContent",343,3541,0,0028848
+"C:/Projects/Teslim/Content/Sprites/pipe-green.png","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Sprites/pipe-green.xnb","TextureProcessor","Texture2DContent",2527,66645,0,0034621
+"C:/Projects/Teslim/Content/Sprites/yellowbird-downflap.png","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Sprites/yellowbird-downflap.xnb","TextureProcessor","Texture2DContent",426,3349,0,002309
+"C:/Projects/Teslim/Content/Sprites/yellowbird-midflap.png","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Sprites/yellowbird-midflap.xnb","TextureProcessor","Texture2DContent",425,3349,0,0024472
+"C:/Projects/Teslim/Content/Sprites/yellowbird-upflap.png","C:/Projects/Teslim/Content/bin/DesktopGL/Content/Sprites/yellowbird-upflap.xnb","TextureProcessor","Texture2DContent",427,3349,0,0031758

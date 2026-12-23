@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Projects\\FlappyBirdProject\\FlappyBird\\FlappyBird.csproj": {}
+    "C:\\Projects\\Teslim\\FlappyBird.csproj": {}
   },
   "projects": {
-    "C:\\Projects\\FlappyBirdProject\\FlappyBird\\FlappyBird.csproj": {
+    "C:\\Projects\\Teslim\\FlappyBird.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Projects\\FlappyBirdProject\\FlappyBird\\FlappyBird.csproj",
+        "projectUniqueName": "C:\\Projects\\Teslim\\FlappyBird.csproj",
         "projectName": "FlappyBird",
-        "projectPath": "C:\\Projects\\FlappyBirdProject\\FlappyBird\\FlappyBird.csproj",
+        "projectPath": "C:\\Projects\\Teslim\\FlappyBird.csproj",
         "packagesPath": "C:\\Users\\hp\\.nuget\\packages\\",
-        "outputPath": "C:\\Projects\\FlappyBirdProject\\FlappyBird\\obj\\",
+        "outputPath": "C:\\Projects\\Teslim\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -78,6 +78,10 @@
               "version": "[8.0.31, 8.0.31]"
             },
             {
+              "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
+              "version": "[8.0.31, 8.0.31]"
+            },
+            {
               "name": "Microsoft.NETCore.App.Host.win-x64",
               "version": "[8.0.31, 8.0.31]"
             },
@@ -86,7 +90,15 @@
               "version": "[8.0.31, 8.0.31]"
             },
             {
+              "name": "Microsoft.NETCore.App.Runtime.win-x64",
+              "version": "[8.0.31, 8.0.31]"
+            },
+            {
               "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.31, 8.0.31]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Runtime.win-x64",
               "version": "[8.0.31, 8.0.31]"
             }
           ],
@@ -96,6 +108,11 @@
             }
           },
           "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json"
+        }
+      },
+      "runtimes": {
+        "win-x64": {
+          "#import": []
         }
       }
     }
